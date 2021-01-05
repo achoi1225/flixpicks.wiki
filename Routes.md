@@ -5,6 +5,7 @@
 | /api/auth/logout | GET | Logout user |
 | /api/auth/signup | POST | Signup new user |
 | | | |
+| | | |
 | /api/users/ | GET | Send back data for all users |
 | /api/users/:id | GET | Send back data for one user |
 | /api/users/reviews/ | GET | Get all reviews for all users |
