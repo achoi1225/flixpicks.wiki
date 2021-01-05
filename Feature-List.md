@@ -15,34 +15,30 @@
 
 ## Profile Page ##
 
+* Registered users have their own profile page with the following features:
  * User info
  * Watch list
- * Favorite Movies
  * Reviews made by user
 
 <br>
 
 ## Reviews ##
  
- * Allow Users to post reviews 
-
-<br>
-
-## Favorite ##
- 
- * Allow Users to favorite movies 
+ * Allow users to post reviews 
+ * Allow users to rate movie (1-5 stars)
 
 <br>
 
 ## Watch List ##
  
- * Allow Users to create a watch list
+ * Allow users to create a watch list
 
 <br>
 
 ## Follow ##
  
- * Allow Users to follow each other
+ * Allow users to follow each other
+ * Users have access to profile of people they are following
 
 <br>
 
