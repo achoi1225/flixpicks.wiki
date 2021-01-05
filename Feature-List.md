@@ -26,13 +26,19 @@
  
  * Allow Users to post reviews 
 
+<br>
+
 ## Favorite ##
  
  * Allow Users to favorite movies 
 
+<br>
+
 ## Watch List ##
  
  * Allow Users to create a watch list
+
+<br>
 
 ## Follow ##
  
