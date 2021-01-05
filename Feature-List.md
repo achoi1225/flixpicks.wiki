@@ -22,6 +22,19 @@
 
 <br>
 
+## Movie Page ##
+
+* Details for chosen movie:
+ * Movie post
+ * Movie trailer
+ * Movie description
+ * Movie year
+ * Movie cast
+ * Reviews section
+
+
+<br>
+
 ## Reviews ##
  
  * Allow users to post reviews 
