@@ -25,5 +25,6 @@
 | /api/users/:userId/follows/followed/:followed_id | POST | Create a follow for user |
 | /api/users/:userId/follows/followers | GET | Get list of people following user |
 |.  |    |    |
+| /api/movies/ | POST | Create a movie |
 | /api/movies/:movieId | GET | Get data for one movie |
 | /api/movies/:movieId | DELETE | DELETE one movie |
