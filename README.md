@@ -75,4 +75,4 @@ Application should open up in your browser from localhost:3000
 
 ## Acknowledgments
 
-* App Academy for helping us develop the skills necessary to create this app.
+* App Academy for teaching the skills and the providing the tools I needed to bring this idea to life. 
