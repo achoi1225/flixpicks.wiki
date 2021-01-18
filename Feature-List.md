@@ -4,8 +4,6 @@
   * Name
   * Email
   * Password
-  * Description
-  * Image?
 
 * Log in for returning users
 
@@ -25,13 +23,12 @@
 ## Movie Page ##
 
 * Details for chosen movie:
- * Movie post
+ * Movie poster
  * Movie trailer
- * Movie description
+ * Movie plot outline
  * Movie year
  * Movie cast
  * Reviews section
-
 
 <br>
 
@@ -48,11 +45,5 @@
 
 <br>
 
-## Follow ##
- 
- * Allow users to follow each other
- * Users have access to profile of people they are following
-
-<br>
 
 
